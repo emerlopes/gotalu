@@ -45,7 +45,7 @@ O sistema do relógio decide quando atualizar o mostrador, e isso pode demorar u
 
 ### Como apago todos os meus dados?
 
-Remova o Gotalu do iPhone e do Apple Watch. Veja os detalhes na [Política de Privacidade](../privacidade/).
+Abra os Ajustes do Gotalu, no iPhone ou no relógio, e toque em **Apagar todos os dados**. O outro aparelho apaga os dados dele ao sincronizar. Não dá para desfazer. Veja os detalhes na [Política de Privacidade](../privacidade/).
 
 ### O Gotalu mede a minha hidratação?
 

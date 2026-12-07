@@ -54,7 +54,9 @@ Se você autorizou a Apple a compartilhar diagnósticos com desenvolvedores, pod
 
 Você pode excluir um registro no Histórico. Ele deixa de contar, mas fica guardado no aparelho, marcado como excluído, para não voltar na sincronização.
 
-Para apagar tudo, remova o Gotalu do iPhone e do Apple Watch. Backups e dados já gravados no Apple Saúde precisam ser apagados à parte.
+Para apagar tudo, abra os Ajustes do Gotalu e toque em "Apagar todos os dados". O outro aparelho apaga os dados dele ao sincronizar.
+
+Backups e dados já gravados no Apple Saúde precisam ser apagados à parte.
 
 ## Seus direitos
 
