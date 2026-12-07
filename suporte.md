@@ -15,13 +15,17 @@ Conte o que aconteceu, qual é o seu iPhone ou Apple Watch e a versão do sistem
 
 ### Não recebo lembretes
 
-Os lembretes chegam pelo Apple Watch. Confira:
+Se o Gotalu está no Apple Watch, os lembretes chegam por ele. Sem o relógio, chegam pelo iPhone. Confira:
 
-1. No relógio, em Ajustes do Gotalu, se **Lembretes** está ligado e se o horário está entre o início e o fim escolhidos.
-2. No app Watch do iPhone, em **Notificações > Gotalu**, se as notificações estão permitidas.
+1. Em Ajustes do Gotalu, se **Lembretes** está ligado e se o horário está entre o início e o fim escolhidos.
+2. Se as notificações do Gotalu estão permitidas: para o relógio, no app Watch, em **Notificações > Gotalu**; para o iPhone, nos Ajustes do iPhone.
 3. Se um modo de Foco está ligado.
 
-Se **Pausar ao bater a meta** estiver ligado, os lembretes param quando você alcança a meta do dia. Abra o Gotalu no relógio pelo menos uma vez por semana: os lembretes são agendados para até sete dias.
+Se a pausa ao alcançar a meta estiver ligada, os lembretes param quando você chega à meta do dia. Abra o Gotalu pelo menos uma vez por semana no aparelho que avisa você: os lembretes são agendados para até sete dias.
+
+### Posso receber os lembretes também no iPhone?
+
+Sim. No iPhone, abra Ajustes do Gotalu e ligue **Avisar neste iPhone**. Se você usa o Apple Watch, o mesmo lembrete pode chegar duas vezes.
 
 ### O iPhone e o relógio mostram valores diferentes
 
@@ -33,15 +37,23 @@ Abra o **Histórico** e toque no registro.
 
 ### Posso usar sem o Apple Watch?
 
-Sim. Você registra água e vê o histórico no iPhone, mas não recebe lembretes.
+Sim. Você registra água, vê o histórico e recebe lembretes no iPhone. Só a gravação no Apple Saúde precisa do relógio.
+
+### Comecei no iPhone. Como passo a usar o relógio?
+
+Abra o Gotalu no relógio, com o iPhone por perto, e aguarde. Seus registros, recipientes e meta passam para ele, e o relógio pula a configuração inicial.
+
+### Como coloco o widget no iPhone?
+
+Toque e segure a Tela de Início, toque em **Editar > Adicionar Widget** e procure o Gotalu. Na Tela Bloqueada, toque e segure e depois toque em **Personalizar**.
 
 ### Como uso o Apple Saúde?
 
 No relógio, abra Ajustes do Gotalu e ligue **Gravar água no Saúde**. Só entram os registros feitos depois disso.
 
-### A complicação está desatualizada
+### A complicação ou o widget está desatualizado
 
-O sistema do relógio decide quando atualizar o mostrador, e isso pode demorar um pouco. Toque na complicação para abrir o app e ver o valor atual.
+O sistema decide quando atualizar a complicação do relógio e o widget do iPhone, e isso pode demorar um pouco. Toque neles para abrir o app e ver o valor atual.
 
 ### Como apago todos os meus dados?
 

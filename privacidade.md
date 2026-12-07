@@ -9,7 +9,7 @@ Em vigor desde 6 de dezembro de 2026.
 
 ## Em resumo
 
-O Gotalu guarda seus dados nos seus aparelhos. O desenvolvedor não recebe nem consegue ver o que você registra.
+O Gotalu guarda seus dados nos seus aparelhos e, se você quiser, no seu iCloud. O desenvolvedor não recebe nem consegue ver o que você registra.
 
 O app não tem conta, anúncios, rastreamento nem ferramentas de análise de uso.
 
@@ -28,7 +28,9 @@ As sugestões de horário dos lembretes são calculadas no próprio aparelho.
 
 O iPhone e o Apple Watch trocam esses dados diretamente entre si, pelo sistema da Apple. O Gotalu não tem servidor.
 
-Se você faz backup do iPhone, no iCloud ou no computador, os dados do app podem fazer parte dele. Esse backup é seu e segue as regras da Apple.
+O backup no iCloud é opcional e começa desligado. Quando ligado, o iPhone guarda uma cópia desses dados na área privada do seu iCloud, que o desenvolvedor não consegue ver. Se você desligar, a última cópia continua lá.
+
+Se você faz backup do iPhone inteiro, no iCloud ou no computador, os dados do app podem fazer parte dele. Esse backup é seu e segue as regras da Apple.
 
 ## Apple Saúde
 
@@ -42,7 +44,7 @@ Se você desligar a integração, o que já foi gravado continua no Apple Saúde
 
 ## Notificações
 
-Os lembretes são opcionais e criados no próprio relógio. Você pode desligá-los nos Ajustes do app.
+Os lembretes são opcionais e criados no próprio relógio ou iPhone. Você pode desligá-los nos Ajustes do app.
 
 ## Compartilhamento
 
@@ -54,9 +56,9 @@ Se você autorizou a Apple a compartilhar diagnósticos com desenvolvedores, pod
 
 Você pode excluir um registro no Histórico. Ele deixa de contar, mas fica guardado no aparelho, marcado como excluído, para não voltar na sincronização.
 
-Para apagar tudo, abra os Ajustes do Gotalu e toque em "Apagar todos os dados". O outro aparelho apaga os dados dele ao sincronizar.
+Para apagar tudo, abra os Ajustes do Gotalu e toque em "Apagar todos os dados". O outro aparelho apaga os dados dele ao sincronizar. O backup do Gotalu no iCloud também é apagado; sem internet, isso acontece quando a conexão voltar.
 
-Backups e dados já gravados no Apple Saúde precisam ser apagados à parte.
+Backups do iPhone inteiro e dados já gravados no Apple Saúde precisam ser apagados à parte.
 
 ## Seus direitos
 
